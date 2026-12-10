@@ -1,16 +1,16 @@
 {
-	"geode": "v6.1.0",
+	"geode": "6.1.0",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "{{ id }}",
-	"name": "{{ name }}",
-	"version": "{{ version }}",
-	"developer": "{{ developer }}",
-	"description": "{{ description }}",
+	"id": "esteban.hola",
+	"name": "hola",
+	"version": "1.0.0",
+	"developer": "Esteban",
+	"description": "el papa de l gang",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	}
